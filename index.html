@@ -69,6 +69,12 @@ footer{color:#788491}
 .hero h1{letter-spacing:-.085em}
 .section h2{letter-spacing:-.07em}
 @media(max-width:600px){.portrait-caption{box-shadow:5px 5px 0 #8297ad}}
+
+/* Final portrait cleanup: no square vignette or fixed square image box */
+.portrait-stage{background:transparent!important;overflow:visible!important}
+.portrait-stage:after{content:none!important;display:none!important}
+.portrait{width:auto!important;height:100%!important;max-width:100%;object-fit:contain;object-position:center bottom}
+@media(max-width:850px){.portrait{height:100%!important;width:auto!important}}
 </style>
 </head>
 <body>
