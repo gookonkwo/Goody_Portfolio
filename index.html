@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#11110f">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0d10">
 <meta name="description" content="GoodGod Okonkwo — AI-Native Engineer building practical software and thoughtful digital experiences.">
 <title>GoodGod Okonkwo — Engineer & Builder</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,6 +25,50 @@ footer{padding:27px 0;display:flex;justify-content:space-between;gap:15px;flex-w
 @media(max-width:850px){.hero{grid-template-columns:1fr;padding:60px 0 65px;gap:15px}.portrait-stage{height:480px;grid-row:1}.hero-copy{grid-row:2}.hero h1{font-size:clamp(4rem,12vw,6.8rem)}.section{padding:85px 0}.work-card.featured{grid-template-columns:1fr}.featured .card-art{min-height:210px}.about,.toolkit{grid-template-columns:1fr;gap:35px}.section-head{display:block}.section-desc{margin-top:17px}}
 @media(max-width:600px){.wrap{width:calc(100% - 36px)}nav{height:65px}.navlinks{gap:13px}.navlinks a{font-size:.65rem}.navlinks a:nth-child(2),.navlinks a:nth-child(4){display:none}.navlinks .contact-link{padding:8px 10px}.hero{padding:35px 0 55px}.portrait-stage{height:390px}.portrait-caption{bottom:4%;left:1%;min-width:205px;padding:12px 14px}.portrait-stamp{right:-3px;top:9%;font-size:.5rem}.hero h1{font-size:clamp(3.8rem,17vw,5.5rem);margin:20px 0}.hero-intro{font-size:.9rem}.hero-note{gap:13px;flex-wrap:wrap;margin-top:30px}.section{padding:72px 0}.section h2{font-size:clamp(2.7rem,12vw,4rem)}.section-head{margin-bottom:30px}.work-grid{grid-template-columns:1fr}.work-card,.work-card.featured{grid-column:auto;min-height:0;padding:17px}.card-art{margin:-17px -17px 18px;height:135px}.featured .card-art{margin:0 0 20px;min-height:170px}.work-card h3{font-size:1.8rem}.card-bottom{align-items:start;flex-direction:column}.about-statement{font-size:2.6rem}.principles{grid-template-columns:1fr}.principle,.principle+.principle{padding:18px 0;border-left:0;border-bottom:1px solid var(--line)}.principle:last-child{border-bottom:0}.tool-list{grid-template-columns:1fr;gap:18px}.timeline-item{grid-template-columns:1fr;gap:6px;padding:19px 0}.contact-panel{padding:34px 23px}.contact-panel h2{font-size:3.3rem}footer{font-size:.52rem}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* Refined dark professional visual system */
+:root{--bg:#0b0d10;--paper:#171c23;--muted:#929ba7;--ink:#edf0f4;--line:#ffffff16;--accent:#a9b8c9;--orange:#7f91a5;--panel:#12171d}
+body{background:radial-gradient(ellipse at 78% 8%,#17212c 0%,transparent 36%),var(--bg);color:var(--ink)}
+.progress{background:#9aafc4}
+header{background:#0b0d10eF;border-bottom-color:#ffffff14}
+.brand span,.navlinks a:hover,.eyebrow,.section-index,.section h2 em,.about-statement span,.tool-group h3,.timeline-item time,.card-top b,.card-link{color:#a9b8c9}
+.navlinks .contact-link{border-color:#8398ad70;color:#c0ccda}
+.hero h1 span{color:#b8c6d4}
+.btn{background:#c3ced9;color:#10151b;border-radius:4px}
+.btn:hover{background:#e0e7ed}
+.btn.outline{border-color:#ffffff30;color:#e5e9ee}
+.btn.outline:hover{border-color:#a9b8c9;color:#c5d1dc}
+.hero-note span:before,.ticker i{color:#a9b8c9}
+.portrait-backdrop{background:#151c25;border-color:#ffffff20;border-radius:3px}
+.portrait-backdrop:before{background:linear-gradient(140deg,#a9b8c91c,transparent 45%),radial-gradient(circle at 70% 20%,#8297ad1b,transparent 45%)}
+.portrait-stamp{background:#111820;border-color:#ffffff25;transform:none}
+.portrait-stamp b{color:#b7c4d1}
+.portrait-caption{background:#171e27;color:#edf0f4;border:1px solid #ffffff24;box-shadow:7px 7px 0 #8297ad}
+.portrait-caption small,.portrait-caption span{color:#aab4bf}
+.ticker{border-color:#ffffff16}
+.section{border-color:#ffffff16}
+.work-card{background:linear-gradient(145deg,#151b22,#10151a);border-color:#ffffff17;border-radius:5px}
+.work-card:hover{border-color:#8ea2b770}
+.card-art{background:linear-gradient(135deg,#202b38,#151b23)}
+.card-art:before{border-color:#a9b8c936;box-shadow:0 0 0 24px #a9b8c909,0 0 0 48px #a9b8c905}
+.card-art .art-word span{color:#b7c6d5}
+.art-purple{background:linear-gradient(135deg,#292b37,#171b23)}
+.art-teal{background:linear-gradient(135deg,#1d3032,#151c22)}
+.art-blue{background:linear-gradient(135deg,#26364a,#151c26)}
+.art-rust{background:linear-gradient(135deg,#393038,#1d1b21)}
+.tags span{border-color:#ffffff20;color:#b9c2cc}
+.about-copy p,.toolkit-intro,.work-card p{color:#aab3bd}
+.principles,.principle+.principle,.timeline,.timeline-item,.tool-group{border-color:#ffffff18}
+.contact-panel{background:#151c24;color:#edf0f4;border:1px solid #ffffff20}
+.contact-panel:after{color:#ffffff05}
+.contact-panel .section-index{color:#a9b8c9}
+.contact-panel p{color:#aab3bd}
+.contact-panel .btn{background:#c3ced9;color:#10151b}
+.contact-panel .btn:hover{background:#e0e7ed}
+footer{color:#788491}
+.hero h1{letter-spacing:-.085em}
+.section h2{letter-spacing:-.07em}
+@media(max-width:600px){.portrait-caption{box-shadow:5px 5px 0 #8297ad}}
 </style>
 </head>
 <body>
